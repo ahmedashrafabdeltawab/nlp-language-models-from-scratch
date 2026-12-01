@@ -1,0 +1,14 @@
+nltk
+numpy
+pandas
+tensorflow
+torch
+scikit-learn
+networkx
+spacy
+sumy
+streamlit
+matplotlib
+seaborn
+wordcloud
+jupyterlab
