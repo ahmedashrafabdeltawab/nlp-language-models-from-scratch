@@ -37,7 +37,7 @@ n-gram LM ─► char-level LSTM LM ─► word-level LSTM LM ─► multi-head 
 ### 4. Text classification: `04-text-classification/`
 | Notebook | Dataset | Reported result |
 |---|---|---|
-| [Twitter entity sentiment](04-text-classification/twitter_entity_sentiment.ipynb) | Kaggle Twitter Entity Sentiment Analysis (4 classes) | TF-IDF + LR 0.74 → best model **0.90** test accuracy (n=14,481), **0.946** on the official validation file |
+| [Twitter entity sentiment](04-text-classification/twitter_entity_sentiment.ipynb) | Kaggle Twitter Entity Sentiment Analysis (4 classes) | TF-IDF features; Logistic Regression, Naive Bayes, SVM and Random Forest compared (0.68–0.90); best **0.90** test accuracy (n=14,481), **0.946** on the official validation file |
 | [Movie-review sentiment](04-text-classification/movie_reviews_sentiment.ipynb) | Kaggle movie reviews | Best accuracy **0.88** (LR / RF / SVM compared) |
 
 ### 5. NLP applications: `05-nlp-apps/`
